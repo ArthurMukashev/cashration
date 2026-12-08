@@ -3,6 +3,7 @@ import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 import Stack from '@mui/material/Stack';
 import Divider from '@mui/material/Divider';
+import { BrandIcon } from './BrandIcon';
 
 interface AuthShellProps {
   title: string;
@@ -72,11 +73,9 @@ export const AuthShell = ({ title, subtitle, children, footer }: AuthShellProps)
               alignItems: 'center',
               justifyContent: 'center',
               bgcolor: 'rgba(255,255,255,0.16)',
-              fontSize: 22,
-              fontWeight: 800,
             }}
           >
-            ₽
+            <BrandIcon size={30} />
           </Box>
           <Typography variant="h5" sx={{ fontWeight: 800 }}>
             ДэйлиЛимит
@@ -139,12 +138,10 @@ export const AuthShell = ({ title, subtitle, children, footer }: AuthShellProps)
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#fff',
-              fontWeight: 800,
               background: 'linear-gradient(135deg, #2563eb 0%, #0f766e 100%)',
             }}
           >
-            ₽
+            <BrandIcon size={28} />
           </Box>
           <Typography variant="h6" sx={{ fontWeight: 800 }}>
             ДэйлиЛимит

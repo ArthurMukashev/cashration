@@ -26,6 +26,7 @@ import PaymentsIcon from '@mui/icons-material/Payments';
 import SettingsIcon from '@mui/icons-material/Settings';
 import LogoutIcon from '@mui/icons-material/Logout';
 import { useAuth } from '../context/AuthContext';
+import { BrandIcon } from './BrandIcon';
 
 const NAV_ITEMS = [
   { key: 'today', path: '/', icon: <TodayIcon /> },
@@ -81,14 +82,11 @@ export const Layout = () => {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#fff',
-                  fontWeight: 800,
-                  fontSize: 20,
                   background: 'linear-gradient(135deg, #2563eb 0%, #0f766e 100%)',
                   boxShadow: '0 10px 24px -12px rgba(37, 99, 235, 0.8)',
                 }}
               >
-                ₽
+                <BrandIcon size={28} />
               </Box>
               <Box sx={{ textAlign: 'left', display: { xs: 'none', sm: 'block' } }}>
                 <Typography variant="subtitle1" sx={{ fontWeight: 800, lineHeight: 1.1 }}>
